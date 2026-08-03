@@ -26,7 +26,7 @@
 ---
 
 ### 👀 Currently Focused On
-- **Next.js 14 & App Router** — performant, SEO-friendly apps
+- **Next.js 16x & App Router** — performant, SEO-friendly apps
 - **LangChain + AI Agents** — building intelligent interfaces
 - **RAG Systems** — embeddings & vector stores for knowledge-aware apps
 - **Fine-tuned LLMs** — domain-specific AI assistants
