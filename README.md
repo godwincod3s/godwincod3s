@@ -1,4 +1,10 @@
-<!-- rickstaa fork -->
+### 📊 GitHub Stats
+
+<!-- <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=godwincod3s&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=godwincod3s&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</p> -->
+
 <p align="center">
   <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=godwincod3s&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
   <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=godwincod3s&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
@@ -67,13 +73,6 @@ I'm open to:
 > 💬 Want to work together? [Open an issue](https://github.com/godwincod3s/godwincod3s/issues) or DM me on [Twitter](https://twitter.com/GodwinCod3s)
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=godwincod3s&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=godwincod3s&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</p>
 
 ### ⏱️ WakaTime Activity
 <p align="center">
